@@ -46,3 +46,8 @@ Questions:
 I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again.
 
 Its very interesting to look at the overlap between Martin's and BGGs top 100 lists. There is probably 50% or more overlap (though radically different order) yet to fully encompass Martin's list you have to extend the BGG rankings to the top 4500 (thanks to apples to apples). Removing that as an outlier you still need 1200.
+
+List Ideas:
+ * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is)
+ * 50 highest table/shelf ratio games (out of top 1500?)
+ * Want to Play Again? (The Most Replayed Games)

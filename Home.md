@@ -36,6 +36,7 @@ Questions:
  * are there games that are super fun but only for a limited number of plays?
  * what are the best games? Most fun?
  * Is BGG just the cult of new or are we actually getting better games?
+ * what are the top shelf to table ratio games
 
 I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again.
 

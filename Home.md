@@ -29,7 +29,13 @@ Games could be getting played often but not most often, where in a year it gets 
 7th continent seems like a textbook case of one that was really hot, rose to the top 10, and is now falling pretty far relatively quickly (compared to 7 wonders which has been clinging in the top50 since 2012 or so). However looking at the plays for the month relative to copies owned 3.1% of 7th Continent games were played this month versus 2.6% of owned copies of 7 wonders getting played. A similarly "fallen" game, Mechs vs. Minions was played 2.1%, Catan  rings in at 1.1%, Carcassonne at 2.2%, Apples to Apples has 0.3%, Azul 8.9%, Gloomhaven 12.1%, and Wingspan holds 25.1%!
 This would be an interesting list for sure.
 
-I haven't yet answered how things on Martin's list would change if you did it monthly rather than annually, though I have the data.
+Questions:
+ * I haven't yet answered how things on Martin's list would change if you did it monthly rather than annually, though I have the data.
+ * How much churn is there in our play habits?
+ * How long does a hot game last?
+ * are there games that are super fun but only for a limited number of plays?
+ * what are the best games? Most fun?
+ * Is BGG just the cult of new or are we actually getting better games?
 
 I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again.
 

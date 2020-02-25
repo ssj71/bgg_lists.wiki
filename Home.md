@@ -30,7 +30,7 @@ data available:
 
 Games could be getting played often but not most often, where in a year it gets more plays but any given month it wouldn't appear (e.g. we play the latest hottest game but when we have extra time we always play X). How much churn is there in our play habits? How long does a hot game last?
 
-7th continent seems like a textbook case of one that was really hot, rose to the top 10, and is now falling pretty far relatively quickly (compared to 7 wonders which has been clinging in the top50 since 2012 or so). However looking at the plays for the month relative to copies owned 3.1% of 7th Continent games were played this month versus 2.6% of owned copies of 7 wonders getting played. A similarly "fallen" game, Mechs vs. Minions was played 2.1%, Catan  rings in at 1.1%, Carcassonne at 2.2%, Apples to Apples has 0.3%, Azul 8.9%, Gloomhaven 12.1%, and Wingspan holds 25.1%!
+7th continent seems like a textbook case of one that was really hot, rose to the top 10, and is now falling pretty far relatively quickly (compared to 7 wonders which has been clinging in the top50 since 2012 or so). However looking at the plays for the month relative to copies owned 3.1% of 7th Continent games were played this month versus 2.6% of owned copies of 7 wonders getting played. A similarly "fallen" game, Mechs vs. Minions was played 2.1%, Catan  rings in at 1.1%, Carcassonne at 2.2%, Apples to Apples has 0.3%, Splendor 4,9%, Azul 8.9%, Gloomhaven 12.1%, and Wingspan holds 25.1%!
 This would be an interesting list for sure.
 
 Questions:

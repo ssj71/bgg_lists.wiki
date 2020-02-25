@@ -11,17 +11,18 @@ I'm coming up with some hybrid system.
 
 I have many things to think through. Are games consumable? Or are they some kind of depreciation item where it gets played less and less. [This image](https://boardgamegeek.com/image/5242868/qwertymartin) indicates that even the "evergreens" like Carcassonne have some drop in their ranking by that method. Some things have major drops and some re-surge often due to availability. Even still if a game is the most fun you've ever had on the first 5 plays and then rather mediocre after is it worth getting?
 
-Availability - fewer playing if nobody can find it
-Play Time - fillers are played more and likely by more people
-Age - people want to try new games even if they like an older one
-Legacy - these games are intentionally only meant to be played a limited number of times
+ * Availability - fewer playing if nobody can find it
+ * Play Time - fillers are played more and likely by more people
+ * Age - people want to try new games even if they like an older one
+ * Legacy - these games are intentionally only meant to be played a limited number of times
+ * Reporting - data only represents the self-reporting population
 
 data available:
-unique players
-total plays
-copies owned
-play time
-rank of most played
+ * unique players
+ * total plays
+ * copies owned
+ * play time
+ * rank of most played
 
 Games could be played often but not most often, where in a year it gets more plays but any given month it wouldn't appear (e.g. Catan). How much churn is there in our play habits? How long does a hot game last?
 
@@ -30,4 +31,6 @@ This would be an interesting list for sure.
 
 I haven't yet answered how things on Martin's list would change if you did it monthly rather than annually, though I have the data.
 
-I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the how many of these copies are getting played idea, but it will be limited to once a month I think as I don't think I can access history of copies owned.
+I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again.
+
+Its very interesting to look at the overlap between Martin's and BGGs top 100 lists. There is probably 50% or more overlap (though radically different order) yet to fully encompass Martin's list you have to extend the BGG rankings to the top 4500 (thanks to apples to apples). Removing that as an outlier you still need 1200.

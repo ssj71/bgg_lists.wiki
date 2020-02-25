@@ -1,15 +1,19 @@
-Welcome to the bgg_replay_list wiki!
+Welcome to the bgg_lists wiki!
 
-Loosely I'm trying to come up with a creative, measurable metric for rating board games using play data on BGG.
+Loosely I'm trying to come up with a creative, measurable metrics for rating board games using data on BGG.
+
+This wiki is really just a brain storm dump.
+
+I started with a stoutness index, trying to rank games by the "depth" divided by the length, looking for short games that are very replayable and deep. I used the weight data on bgg minus one, divided by the median length span on the game's page. It was ok. I feel ok with the results, but it was a pretty niche group that took interest. Game length seemed a bit innacurate (usually changes by # players) and weight doesn't really show depth but also is proportional to the length, complexity, and number of pages in the rulebook. Additionally there's a bias by game genre (TCGs, abstracts, wargames all "weigh" a bit more).
 
 Currently the BGG rankings are based on the idea of "if lots of people are rating a game highly, it should be top." This is showing lots of "hot" games like Gloomhaven and Nemesis. People are condemning this as "the cult of new," arguing that people are chasing the latest fad and overrating games based on hype but not adjusting ratings a year later when they are no longer playing it and the thrill is gone.
 
-There is a major discussion on Martin's [geeklist](https://boardgamegeek.com/geeklist/269207/alternative-top-100-based-popularity-over-time) where someone displayed the top100 games that have been the most played (by unique players) for the most years. This highlights evergreens such as Catan and Carcasonne, however I think it is a bit like saying McDonalds has sold the most burgers so they are the best. Some people love them and they must be good enough that people are still buying them, but in my humble opinion we can find something better. This method takes a full year to update and even then will move too slowly to reflect the current state of gaming. I believe the industry is more dynamic than that.
+There is a major discussion on Martin's [geeklist](https://boardgamegeek.com/geeklist/269207/alternative-top-100-based-popularity-over-time) where he displayed the top 100 games that have been the most played (by unique players) for the most years. This highlights evergreens such as Catan and Carcasonne, however I think it is a bit like saying McDonalds has sold the most burgers so they are the best. Some people love a big Mac and they are demonstrably good enough (for the price) that people are still buying them, but in my humble opinion we can find a better burger. Additionally this method takes a full year to update results and even then will move too slowly to reflect the current state of gaming. I believe the industry is more dynamic than that. Perhaps with a 10 year window it would be a bit more introspective, but his intent was to showcase the classics.
 
 SO....
 I'm coming up with some hybrid system.
 
-I have many things to think through. Are games consumable? Or are they some kind of depreciation item where it gets played less and less. [This image](https://boardgamegeek.com/image/5242868/qwertymartin) indicates that even the "evergreens" like Carcassonne have some drop in their ranking by that method. Some things have major drops and some re-surge often due to availability. Even still if a game is the most fun you've ever had on the first 5 plays and then rather mediocre after is it worth getting?
+I have many things to think through. Are games consumable? Or are better described as a depreciation item where it gets played less and less. [This image](https://boardgamegeek.com/image/5242868/qwertymartin) indicates that even the "evergreens" like Carcassonne have some drop in their ranking by that method. Some things have major drops and some re-surge often due to availability. Even still if a game is the most fun you've ever had on the first 5 plays and then rather mediocre after is it worth getting?
 
  * Availability - fewer playing if nobody can find it
  * Play Time - fillers are played more and likely by more people
@@ -37,6 +41,7 @@ Questions:
  * what are the best games? Most fun?
  * Is BGG just the cult of new or are we actually getting better games?
  * what are the top shelf to table ratio games
+ * are we seeing shifts in the hobby, or just the people on BGG?
 
 I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again.
 

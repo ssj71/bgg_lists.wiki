@@ -4,6 +4,10 @@ Loosely I'm trying to come up with a creative, measurable metrics for rating boa
 
 This wiki is really just a brain storm dump.
 
+https://boardgamegeek.com/xmlapi2/thing?id=68448&stats=1
+vs
+https://www.boardgamegeek.com/xmlapi/boardgame/68448?stats=1
+
 I started with a stoutness index, trying to rank games by the "depth" divided by the length, looking for short games that are very replayable and deep. I used the weight data on bgg minus one, divided by the median length span on the game's page. It was ok. I feel ok with the results, but it was a pretty niche group that took interest. Game length seemed a bit innacurate (usually changes by # players) and weight doesn't really show depth but also is proportional to the length, complexity, and number of pages in the rulebook. Additionally there's a bias by game genre (TCGs, abstracts, wargames all "weigh" a bit more).
 
 Currently the BGG rankings are based on the idea of "if lots of people are rating a game highly, it should be top." This is showing lots of "hot" games like Gloomhaven and Nemesis. People are condemning this as "the cult of new," arguing that people are chasing the latest fad and overrating games based on hype but not adjusting ratings a year later when they are no longer playing it and the thrill is gone.

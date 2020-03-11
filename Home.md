@@ -53,6 +53,8 @@ The churn seems pretty high, especially at the top. I think a kickstarter gets d
 
 I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again. Just dividing unique users over 6 months by current number of copies owned just seems to highlight the hyped games that get a ton of plays at conventions or just after KS delivery. This is where it makes sense to just flat out ban games less than a year old...
 
+I might have better success by fully scraping the players and figuring out which ones own that game and only counting those? Or should I go the other way and scrape the owners and figure out which ones have played more recently? Either way sounds slow and not that much more accurate.
+
 Its very interesting to look at the overlap between Martin's and BGGs top 100 lists. There is probably 50% or more overlap (though radically different order) yet to fully encompass Martin's list you have to extend the BGG rankings to the top 4500 (thanks to apples to apples). Removing that as an outlier you still need 1200. There isn't a high correlation between the most played and top rated lists, but the top 100 are nearly all in the 500 most played (by unique user).
 
 

@@ -47,11 +47,18 @@ Questions:
  * what are the top shelf to table ratio games
  * are we seeing shifts in the hobby, or just the people on BGG?
 
-I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again.
+I was thinking I'd like to see which games are being *re*played the most, but game length makes that a bit poor and I don't trust the time data on bgg very well. I could grab the play records over some period and calculate some average playtime.
 
-Its very interesting to look at the overlap between Martin's and BGGs top 100 lists. There is probably 50% or more overlap (though radically different order) yet to fully encompass Martin's list you have to extend the BGG rankings to the top 4500 (thanks to apples to apples). Removing that as an outlier you still need 1200.
+The churn seems pretty high, especially at the top. I think a kickstarter gets delivered, the game launches to 2nd or 3rd most played for the month, then drops off precipitously after the 2nd month. That keeps the number of unique players high even if averaged over 6 months, but then it has to compete with the KS that delivered the months before and after.
+
+I'm liking the "how many of these owned copies are getting played" idea, but it will be limited to once a month I think as I don't think I can access history of copies owned. I could probably piecemeal it from the dates on the ownership entries plus the previously owned, but that sounds a little shaky. I'd like to highlight older games that are still being played frequently, but I'm not sure the best way to do that without just making it a popularity list again. Just dividing unique users over 6 months by current number of copies owned just seems to highlight the hyped games that get a ton of plays at conventions or just after KS delivery. This is where it makes sense to just flat out ban games less than a year old...
+
+Its very interesting to look at the overlap between Martin's and BGGs top 100 lists. There is probably 50% or more overlap (though radically different order) yet to fully encompass Martin's list you have to extend the BGG rankings to the top 4500 (thanks to apples to apples). Removing that as an outlier you still need 1200. There isn't a high correlation between the most played and top rated lists, but the top 100 are nearly all in the 500 most played (by unique user).
+
+
 
 List Ideas:
  * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is)
  * 50 highest table/shelf ratio games (out of top 1500?)
+    * tried this but unique players heavily favors new games
  * Want to Play Again? (The Most Replayed Games)

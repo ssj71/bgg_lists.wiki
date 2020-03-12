@@ -17,7 +17,7 @@ There is a major discussion on Martin's [geeklist](https://boardgamegeek.com/gee
 SO....
 I'm coming up with some hybrid system.
 
-I have many things to think through. Are games consumable? Or are better described as a depreciation item where it gets played less and less. [This image](https://boardgamegeek.com/image/5242868/qwertymartin) indicates that even the "evergreens" like Carcassonne have some drop in their ranking by that method. Some things have major drops and some re-surge often due to availability. Even still if a game is the most fun you've ever had on the first 5 plays and then rather mediocre after is it worth getting?
+I have many things to think through. Are games consumable? YES MOST ARE. Or are better described as a depreciation item where it gets played less and less. [This image](https://boardgamegeek.com/image/5242868/qwertymartin) indicates that even the "evergreens" like Carcassonne have some drop in their ranking by that method. Some things have major drops and some re-surge often due to availability. Even still if a game is the most fun you've ever had on the first 5 plays and then rather mediocre after is it worth getting?
 
  * Availability - fewer playing if nobody can find it
  * Play Time - fillers are played more and likely by more people

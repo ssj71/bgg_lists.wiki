@@ -63,4 +63,5 @@ List Ideas:
  * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is)
  * 50 highest table/shelf ratio games (out of top 1500?)
     * tried this but unique players heavily favors new games
+    * maybe try games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
  * Want to Play Again? (The Most Replayed Games)

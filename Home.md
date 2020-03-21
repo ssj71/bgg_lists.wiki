@@ -60,8 +60,10 @@ Its very interesting to look at the overlap between Martin's and BGGs top 100 li
 
 
 List Ideas:
- * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is)
+ * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is) - game popularity half-life
  * 50 highest table/shelf ratio games (out of top 1500?)
     * tried this but unique players heavily favors new games
-    * maybe try games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
+    * decided to go with it but take unique players over 1 year and remove anything newer than 2 years old (most KS deliver within that window). It still favors the newest games, but a lot of older games still show up.
+* games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
+    * played with that but games typically are played most 2 months in a row so each game would spike when the 2 months straddle the 2 periods. There is no way to eliminate just the players that only played for those 2 months (you will eliminate players who play every month, the state is not observable).
  * Want to Play Again? (The Most Replayed Games)

@@ -82,4 +82,12 @@ As pointed out by https://boardgamegeek.com/geeklist/273530/top-games-weight-cat
 * Heavyweight [4.0-4.5)
 * Super-Heavyweight [4.5-5.0]
 
-could do a similar thing with play time :)
+could do a similar thing with play time :) Divide number of players by min and max playtime and provide top 10 for 2,3,4,5,6 players for game in:
+* 20 min
+* 30 min
+* 45 min
+* 60 min
+* 90 min
+
+or less. More than that sounds like you can pretty much play whatever.
+

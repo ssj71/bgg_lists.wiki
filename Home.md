@@ -5,7 +5,9 @@ Loosely I'm trying to come up with a creative, measurable metrics for rating boa
 This wiki is really just a brain storm dump.
 
 https://boardgamegeek.com/xmlapi2/thing?id=68448&stats=1
+
 vs
+
 https://www.boardgamegeek.com/xmlapi/boardgame/68448?stats=1
 
 I started with a stoutness index, trying to rank games by the "depth" divided by the length, looking for short games that are very replayable and deep. I used the weight data on bgg minus one, divided by the median length span on the game's page. It was ok. I feel ok with the results, but it was a pretty niche group that took interest. Game length seemed a bit innacurate (usually changes by # players) and weight doesn't really show depth but also is proportional to the length, complexity, and number of pages in the rulebook. Additionally there's a bias by game genre (TCGs, abstracts, wargames all "weigh" a bit more).
@@ -67,3 +69,15 @@ List Ideas:
 * games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
     * played with that but games typically are played most 2 months in a row so each game would spike when the 2 months straddle the 2 periods. There is no way to eliminate just the players that only played for those 2 months (you will eliminate players who play every month, the state is not observable).
  * Want to Play Again? (The Most Replayed Games)
+
+### top games by weight
+
+As pointed out by https://boardgamegeek.com/geeklist/273530/top-games-weight-category game ratings are biased by weight. I could find the top games per weight class. Grabbing weight classes from wikipedia's article on boxing classes:
+* Flyweight [1.0-1.5)
+* Featherweight [1.5-2.0)
+* Welterweight [2.0-2.5)
+* Middleweight [2.5-3.0)
+* Light-Heavyweight [3.0-3.5)
+* Cruiserweight [3.5-4.0)
+* Heavyweight [4.0-4.5)
+* Super-Heavyweight [4.5-5.0]

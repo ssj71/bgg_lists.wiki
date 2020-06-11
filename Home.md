@@ -59,7 +59,7 @@ I might have better success by fully scraping the players and figuring out which
 
 Its very interesting to look at the overlap between Martin's and BGGs top 100 lists. There is probably 50% or more overlap (though radically different order) yet to fully encompass Martin's list you have to extend the BGG rankings to the top 4500 (thanks to apples to apples). Removing that as an outlier you still need 1200. There isn't a high correlation between the most played and top rated lists, but the top 100 are nearly all in the 500 most played (by unique user).
 
-
+https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-version has some good discussion on assigning a point system. The results are pretty good!
 
 List Ideas:
  * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is) - game popularity half-life
@@ -67,7 +67,7 @@ List Ideas:
     * tried this but unique players heavily favors new games
     * decided to go with it but take unique players over 1 year and remove anything newer than 2 years old (most KS deliver within that window). It still favors the newest games, but a lot of older games still show up.
 * games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
-    * played with that but games typically are played most 2 months in a row so each game would spike when the 2 months straddle the 2 periods. There is no way to eliminate just the players that only played for those 2 months (you will eliminate players who play every month, the state is not observable).
+    * played with that but brand new games typically are played most 2 months in a row so each game would spike when the 2 months straddle the 2 periods. There is no way to eliminate just the players that only played for those 2 months (you will eliminate players who play every month, the state is not observable).
  * Want to Play Again? (The Most Replayed Games)
 
 ### top games by weight
@@ -81,3 +81,5 @@ As pointed out by https://boardgamegeek.com/geeklist/273530/top-games-weight-cat
 * Cruiserweight [3.5-4.0)
 * Heavyweight [4.0-4.5)
 * Super-Heavyweight [4.5-5.0]
+
+could do a similar thing with play time :)

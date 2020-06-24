@@ -63,7 +63,7 @@ https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-
 
 List Ideas:
  * Underrated (the ones we missed) - Highest ( ( avg rating - geek rating ) * number of ratings
-    * times is probably going to overpower it, but it would be nice to factor that in
+    * times nratings is probably going to overpower it, but it would be nice to factor that in
  * top 100 by avg rating - meh
  * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is) - game popularity half-life
  * 50 highest table/shelf ratio games (out of top 1500?)

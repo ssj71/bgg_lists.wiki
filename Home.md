@@ -62,7 +62,8 @@ Its very interesting to look at the overlap between Martin's and BGGs top 100 li
 https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-version has some good discussion on assigning a point system. The results are pretty good!
 
 List Ideas:
- * Underrated 500 - top ranked games with under 500 ratings, also 200
+ * Underrated (the ones we missed) - Highest ( ( avg rating - geek rating ) * number of ratings
+    * times is probably going to overpower it, but it would be nice to factor that in
  * top 100 by avg rating - meh
  * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is) - game popularity half-life
  * 50 highest table/shelf ratio games (out of top 1500?)

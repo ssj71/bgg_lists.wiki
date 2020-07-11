@@ -75,10 +75,11 @@ https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-
 * games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
     * played with that but brand new games typically are played most 2 months in a row so each game would spike when the 2 months straddle the 2 periods. There is no way to eliminate just the players that only played for those 2 months (you will eliminate players who play every month, the state is not observable).
  * Want to Play Again? (The Most Replayed Games)
- * Top 100 Churn by Year
+ * Top 100 Churn by Year (Quantified)
     * number of new games entering top 100 that year (which is equal to the number lost)
     * avg time in top 100 of games in the top 100 that year (in years?)
     * median time in top 100
+    * probably limited to top 50 due to data availability, would need to parse these https://www.boardgamegeek.com/geeklist/30543/bgg-top-50-statistics-meta-list
  * What to Play? See below
 
 ### top games by weight

@@ -1,6 +1,6 @@
 Welcome to the bgg_lists wiki!
 
-Loosely I'm trying to come up with a creative, measurable metrics for rating board games using data on BGG.
+Loosely I'm trying to come up with creative, measurable metrics for ranking board games using data on BGG.
 
 This wiki is really just a brain storm dump.
 

@@ -64,7 +64,10 @@ https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-
 ## List Ideas:
  * Underrated (the ones we missed) - Highest ( ( avg rating - geek rating ) * number of ratings
     * times nratings is probably going to overpower it, but it would be nice to factor that in, mebbe *log10(nratings)
- * top 100 by avg rating - meh
+    * that didn't work, produced games with low avg rating and even lower beysian instead  try (avg rating) / (geek rating) 
+    * nrating could be factored in as a ratio to the most rated game
+    * would be nice to come up with a "potential" score and maybe a "how much a difference a single review can do" score
+ * top 100 by avg rating - meh, you can do that on the browse/advanced search
  * top 50 longest in the top 500 most played (need to play with top N to see where a good sweet spot is) - game popularity half-life
  * 50 highest table/shelf ratio games (out of top 1500?)
     * tried this but unique players heavily favors new games
@@ -72,6 +75,11 @@ https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-
 * games with the largest stable user base, number of unique players who played it in 2 6mo windows in a row, then divide by number owned.
     * played with that but brand new games typically are played most 2 months in a row so each game would spike when the 2 months straddle the 2 periods. There is no way to eliminate just the players that only played for those 2 months (you will eliminate players who play every month, the state is not observable).
  * Want to Play Again? (The Most Replayed Games)
+ * Top 100 Churn by Year
+    * number of new games entering top 100 that year (which is equal to the number lost)
+    * avg time in top 100 of games in the top 100 that year (in years?)
+    * median time in top 100
+ * What to Play? See below
 
 ### top games by weight
 
@@ -85,7 +93,9 @@ As pointed out by https://boardgamegeek.com/geeklist/273530/top-games-weight-cat
 * Heavyweight [4.0-4.5)
 * Super-Heavyweight [4.5-5.0]
 
-could do a similar thing with play time :) Divide number of players by min and max playtime and provide top 10 for 2,3,4,5,6 players for game in:
+## What to Play?
+A matrix of top games (by bgg rank) based on number of players and play time
+Divide number of players by min and max playtime and provide top 5 for 1,2,3,4,5,6 players for game in:
 * 20 min
 * 30 min
 * 45 min

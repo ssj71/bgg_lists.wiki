@@ -77,7 +77,8 @@ https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-
  * Want to Play Again? (The Most Replayed Games)
  * Top 100 Churn by Year (Quantified)
     * number of new games entering top 100 that year (which is equal to the number lost)
-    * avg time in top 100 of games in the top 100 that year (in years?)
+    * number of games that ONLY appeard in top 100 that year
+    * avg time in top 100 of games in the top 100 that year (in months?)
     * median time in top 100
     * probably limited to top 50 due to data availability, would need to parse these https://www.boardgamegeek.com/geeklist/30543/bgg-top-50-statistics-meta-list
  * What to Play? See below

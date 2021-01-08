@@ -62,6 +62,8 @@ Its very interesting to look at the overlap between Martin's and BGGs top 100 li
 https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-version has some good discussion on assigning a point system. The results are pretty good!
 
 ## List Ideas:
+ * biggest losers - (games that have fallen furthest in rank since 2016)
+ * climbers of the month/year - sliding 30 day window
  * Underrated (the ones we missed) - Highest ( ( avg rating - geek rating ) * number of ratings
     * times nratings is probably going to overpower it, but it would be nice to factor that in, mebbe *log10(nratings)
     * that didn't work, produced games with low avg rating and even lower beysian instead  try (avg rating) / (geek rating) 
@@ -105,4 +107,5 @@ Divide number of players by min and max playtime and provide top 5 for 1,2,3,4,5
 * 90 min
 
 or less. More than that sounds like you can pretty much play whatever.
+Done. TOTAL DUD.
 

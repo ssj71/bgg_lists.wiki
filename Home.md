@@ -62,7 +62,7 @@ Its very interesting to look at the overlap between Martin's and BGGs top 100 li
 https://boardgamegeek.com/geeklist/272430/most-played-games-all-time-april-2020-version has some good discussion on assigning a point system. The results are pretty good!
 
 ## List Ideas:
- * biggest losers - (games that have fallen furthest in rank since 2016), want to know dates, ranks, #ratings
+ * biggest losers - (games that have fallen furthest in rank since 2016), want to know dates, ranks, #ratings, should look at how it fell relative to the others in the list at the time of its peak (so don't account for new games overtaking it)
  * climbers of the month/year - sliding 30 day window
  * Underrated (the ones we missed) - Highest ( ( avg rating - geek rating ) * number of ratings
     * times nratings is probably going to overpower it, but it would be nice to factor that in, mebbe *log10(nratings)
